@@ -119,6 +119,72 @@ img {
   border-radius: 10px;
 }
 
+/* BOTÃO FIXO DO WHATSAPP */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25D366;
+  color: #fff;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  text-decoration: none;
+  z-index: 1000;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+}
+
+/* TOOLTIP */
+.whatsapp-tooltip {
+  position: absolute;
+  bottom: 70px;
+  right: 0;
+  background-color: #00a035;
+  color: #fff;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  opacity: 0;
+  visibility: hidden;
+  white-space: nowrap;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  transform: translateY(10px);
+}
+
+.whatsapp-float:hover .whatsapp-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Pequena setinha do tooltip */
+.whatsapp-tooltip::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  right: 18px;
+  border-width: 6px;
+  border-style: solid;
+  border-color: #00a035 transparent transparent transparent;
+}
+
+.whatsapp-float {
+  background-color: #00a035; /* fundo branco */
+}
+
+.whatsapp-float svg {
+  fill: #fff; /* verde oficial do WhatsApp */
+}
+
 /*---------------------------------------
   CUSTOM LINK               
 -----------------------------------------*/
